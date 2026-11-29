@@ -1,4 +1,13 @@
-(function () {
+(async function () {
+  // ---- Load shared navbar/footer from /global before anything else ----
+  await Promise.all([].slice.call(document.querySelectorAll('[data-include]')).map(async function (el) {
+    try {
+      var r = await fetch(el.dataset.include);
+      if (!r.ok) throw new Error(r.status);
+      el.outerHTML = await r.text();
+    } catch (err) { console.warn('Could not load ' + el.dataset.include, err); }
+  }));
+
   // ---- Page behaviour: contact dialog, scroll-to-top ----
   var $ = function (s) { return document.querySelector(s); };
   var dlg = $('#contact-dialog'), cb = $('#contact-me-button'), cl = $('#close-contact-dialog'), up = $('#scroll-to-top');
@@ -14,23 +23,13 @@
     sync();
   }
 
-  // ---- Cursor settings (also adjustable live from the panel) ----
+  // ---- Cursor settings (edit these to change speeds and cursor count) ----
   var CONFIG = {
-    cursors: 4,   // how many cursors build the page at once (1-8)
-    typing: 1,    // typing speed multiplier
-    moving: 1,    // cursor travel speed multiplier
-    dragging: 1   // drag-select speed multiplier
+    cursors: 8,   // how many cursors build the page at once (1-8)
+    typing: 1.5,    // typing speed multiplier
+    moving: 1.5,    // cursor travel speed multiplier
+    dragging: 1.5   // drag-select speed multiplier
   };
-  var panel = $('.cfg');
-  if (panel) {
-    panel.querySelectorAll('input[data-k]').forEach(function (inp) {
-      var out = inp.parentNode.querySelector('output');
-      inp.value = CONFIG[inp.dataset.k];
-      var show = function () { out.textContent = inp.dataset.k === 'cursors' ? inp.value : (+inp.value).toFixed(2).replace(/0$/, '') + '×'; };
-      show();
-      inp.addEventListener('input', function () { CONFIG[inp.dataset.k] = +inp.value; show(); });
-    });
-  }
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   // ---- Cursor engine ----
@@ -134,7 +133,7 @@
   function measure() {
     var list = typed.filter(function (e) { return !e._started; });
     list.forEach(function (e) { e.style.minHeight = e.style.minWidth = ''; e.textContent = e.dataset.txt; });
-    var m = list.map(function (e) { return [e.offsetHeight, Math.min(e.offsetWidth, innerWidth - 40)]; });
+    var m = list.map(function (e) { return [e.offsetHeight, Math.min(e.offsetWidth, e.parentElement.clientWidth)]; });
     list.forEach(function (e, i) { e.style.minHeight = m[i][0] + 'px'; e.style.minWidth = m[i][1] + 'px'; e.textContent = ''; });
   }
   function typeLoop(c, caret, node, txt) {
