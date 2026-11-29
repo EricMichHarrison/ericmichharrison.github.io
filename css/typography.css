@@ -1,94 +1,16 @@
-body {
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-}
-
-.nav-title {
-  font-weight: 700;
-  font-size: 24px;
-}
-
-.button-text {
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.main-title {
-  font-size: 40px;
-  font-weight: 700;
-}
-
-.subheader-text {
-  font-size: 20px;
-  font-weight: 700;
-}
-.education-date-text {
-  font-size: 20px;
-  font-weight: 700;
-}
-.body-text {
-  font-size: 16px;
-  font-weight: 500;
-}
-
-.project-card-text {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  display: -webkit-box;
-  -webkit-line-clamp: 4;
-  -webkit-box-orient: vertical;
-}
-
-.project-title {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  display: -webkit-box;
-  -webkit-line-clamp: 1;
-  -webkit-box-orient: vertical;
-}
-
-/* Project Page */
-
- .project-section {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .project-list {
-      margin: 0;
-      padding-left: 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .table-scroll {
-      overflow-x: auto;
-    }
-
-    .project-table {
-      width: 100%;
-      border-collapse: collapse;
-      color: var(--color-text);
-    }
-
-    .project-table th,
-    .project-table td {
-      text-align: left;
-      padding: 8px 12px;
-      border-bottom: 2px solid var(--color-text);
-      vertical-align: top;
-    }
-
-    .project-table th {
-      background-color: var(--color-button);
-    }
-
-    .bom-toggle>summary {
-      cursor: pointer;
-      margin-bottom: 16px;
-    }
-
-    video.gallery-image {
-      background: #000;
-    }
+/* Type: Manrope for text, JetBrains Mono for small labels */
+body{font:400 1rem/1.6 "Manrope",system-ui,sans-serif;color:var(--ink)}
+h1,h2,h3,.main-title,.subheader-text{font-weight:800;letter-spacing:-.025em;line-height:1.08;margin:0}
+.nav-title{font-weight:800;font-size:1.05rem;letter-spacing:-.01em}
+.main-title{display:block;font-size:clamp(2.4rem,7vw,4.8rem)}
+.subheader-text{display:block;font-size:clamp(1.9rem,5vw,3rem)}
+.subheader-text.project-title{font-size:1.35rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.body-text{display:block;color:var(--mut);font-size:1.05rem;max-width:62ch}
+.header-text .body-text{font-size:clamp(1.05rem,2.2vw,1.3rem);max-width:46ch}
+.project-card-text{font-size:.95rem;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.button-text{font-weight:800;font-size:.95rem}
+.education-title-bar .subheader-text{font-size:1.4rem;display:flex;align-items:center;gap:.6rem}
+.education-date-text,.contact-methods a,.cfg{font-family:"JetBrains Mono",ui-monospace,monospace}
+.education-date-text{font-size:.72rem;font-weight:500;letter-spacing:.05em;color:var(--red);background:var(--redbg);border:1px solid color-mix(in srgb,var(--red) 45%,transparent);padding:.35rem .55rem;border-radius:3px}
+.contact-dialog-header h2{font-size:1.3rem}
+.contact-methods a{font-size:.85rem}
