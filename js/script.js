@@ -232,29 +232,36 @@
   // Posted by Peter, modified by community. See post 'Timeline' for change history
   // Retrieved 2026-11-30, License - CC BY-SA 3.0
 
-  function onKonamiCode(cb) {
+  function onCode(cb) {
     var input = '';
     // var key = '38384040373937396665';
     var key = '66'; //just for testing
     document.addEventListener('keydown', function (e) {
       input += ("" + e.keyCode);
       if (input === key) {
+        input = '';
         return cb();
       }
-      if (!key.indexOf(input)) return;
-      input = ("" + e.keyCode);
+      if (!key.startsWith(input)) {
+        input = ("" + e.keyCode);
+      }
     });
   }
 
-  onKonamiCode(function () {
+  // onCode(function () {
+  //   var x = document.getElementById("cursorSettings");
+  //   if (x.style.visibility == "hidden") {
+  //     // x.style.visibility = "visible";
+  //     x.style.animation = "fadeInUp 1s";
+  //   } else {
+  //     // x.style.visibility = "hidden";
+  //     x.style.animation = "fadeOutDown 1s";
+  //   }
+  // })
+
+  onCode(function () {
     var x = document.getElementById("cursorSettings");
-    if (x.style.visibility == "hidden") {
-      x.style.visibility = "visible";
-      x.style.animation = "fadeInUp 1s"
-    } else {
-      x.style.visibility = "hidden";
-      x.style.animation = "fadeOutDown 1s"
-    }
+   x.classList.toggle("visible");
   })
 
 })();

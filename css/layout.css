@@ -220,7 +220,15 @@
     background: var(--card);
     color: var(--ink);
     border: 1px solid var(--line);
-    border-radius: 10px
+    border-radius: 10px;
+}
+
+.contact-dialog[open] {
+  animation: contact-dialog-in 150ms ease-out;
+}
+
+.contact-dialog.dialog-closing {
+  animation: contact-dialog-out 150ms ease-in forwards;
 }
 
 .contact-dialog::backdrop {
