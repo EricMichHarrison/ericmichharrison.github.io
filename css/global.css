@@ -1,3 +1,4 @@
+@import url('/css/animations.css');
 /* :root {
     --bg: #08080c;
     --ink: #f3f3f6;
@@ -14,12 +15,12 @@
 } */
 
 :root {
-    --bg: #f6f5ed;
-    --ink: #4b2525;
+    --bg: #08080c;
+    --ink: #f3f3f6;
     --mut: #a3a3b0;
     --card: #101018;
     --line: #262631;
-    --primary: #3a438c;
+    --primary: #ff4d55;
     --primarybg: rgba(255, 77, 85, .13);
     --glow: rgba(255, 77, 85, .1);
     --icon: brightness(0) invert(1);

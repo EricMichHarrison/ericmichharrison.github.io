@@ -1,5 +1,5 @@
 (async function () {
-  // ---- Load shared navbar/footer from /global before anything else ----
+  // ---- Load shared navbar/footer/cursorSettings from /global before anything else ----
   await Promise.all([].slice.call(document.querySelectorAll('[data-include]')).map(async function (el) {
     try {
       var r = await fetch(el.dataset.include);
@@ -210,9 +210,51 @@
     }, { threshold: .12 });
     // main page sections, then project-page header and sections
     ['#portfolio-header', '#about-section', '#education-and-awards-seciton', '#my-work-section', '#my-hobbies-section',
-     '#footer', '#project-header', '.project-details-content > .project-section']
+      '#footer', '#project-header', '.project-details-content > .project-section']
       .forEach(function (s) { document.querySelectorAll(s).forEach(function (el) { io.observe(el); }); });
   }
   // Measure after web fonts load so reserved sizes are exact.
   Promise.race([document.fonts ? document.fonts.ready : Promise.resolve(), sleep(1500)]).then(init);
+
+  // Cursor control panel
+  var panel = $('.cfg');
+  if (panel) {
+    panel.querySelectorAll('input[data-k]').forEach(function (inp) {
+      var out = inp.parentNode.querySelector('output');
+      inp.value = CONFIG[inp.dataset.k];
+      var show = function () { out.textContent = inp.dataset.k === 'cursors' ? inp.value : (+inp.value).toFixed(2).replace(/0$/, '') + '×'; };
+      show();
+      inp.addEventListener('input', function () { CONFIG[inp.dataset.k] = +inp.value; show(); });
+    });
+  }
+
+  // Source - https://stackoverflow.com/a/45576888
+  // Posted by Peter, modified by community. See post 'Timeline' for change history
+  // Retrieved 2026-11-30, License - CC BY-SA 3.0
+
+  function onKonamiCode(cb) {
+    var input = '';
+    // var key = '38384040373937396665';
+    var key = '66'; //just for testing
+    document.addEventListener('keydown', function (e) {
+      input += ("" + e.keyCode);
+      if (input === key) {
+        return cb();
+      }
+      if (!key.indexOf(input)) return;
+      input = ("" + e.keyCode);
+    });
+  }
+
+  onKonamiCode(function () {
+    var x = document.getElementById("cursorSettings");
+    if (x.style.visibility == "hidden") {
+      x.style.visibility = "visible";
+      x.style.animation = "fadeInUp 1s"
+    } else {
+      x.style.visibility = "hidden";
+      x.style.animation = "fadeOutDown 1s"
+    }
+  })
+
 })();

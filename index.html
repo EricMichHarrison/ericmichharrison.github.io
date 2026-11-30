@@ -1,134 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<link rel="icon" href="./assets/images/bitmoji.png" />
-<title>Eric Harrison Portfolio</title>
-<meta name="description" content="Eric Harrison's Portfolio.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;800&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="./css/layout.css">
-<link rel="stylesheet" href="./css/typography.css">
-<link rel="stylesheet" href="./css/utilities.css">
-<script defer src="./js/script.js"></script>
+  <meta charset="utf-8">
+  <link rel="icon" href="./assets/images/bitmoji.png" />
+  <title>Eric Harrison Portfolio</title>
+  <meta name="description" content="Eric Harrison's Portfolio.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;800&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/typography.css">
+  <link rel="stylesheet" href="./css/utilities.css">
+  <script defer src="./js/script.js"></script>
 </head>
+
 <body>
 
-<!-- NAVBAR + contact popup (global/navbar.html) -->
-<div data-include="/global/navbar.html"></div>
+  <!-- NAVBAR + contact popup (global/navbar.html) -->
+  <div data-include="/global/navbar.html"></div>
 
-<!-- MAIN PAGE CONTENT -->
-<div id="main-content">
-
-  <!-- PORTFOLIO HEADER -->
-  <div id="portfolio-header">
-    <div id="portfolio-header-text-container">
-      <div class="header-text">
-        <span class="main-title" data-a="type">Hey, I’m Eric Harrison.</span>
-        <div class="body-text" data-a="type">I’m a Mechanical Engineering Student and hobby coder who aims to help other creatives build out their portfolios, skillset, and businesses.</div>
-      </div>
-      <div class="portfolio-header-actions">
-        <a class="button" id="my-project-link" href="#my-work-section" data-a="place"><span class="button-text">Check out my projects</span><img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
-        <a class="button" id="my-hobbies-link" href="#my-hobbies-section" data-a="place"><span class="button-text">Check out my Cool Hobbies</span><img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
-      </div>
-    </div>
-    <div id="portfolio-header-image-container" data-a="place">
-      <img src="./assets/images/bitmoji.png" class="portfolio-header-image" alt="" />
-    </div>
+  <div id="cursorSettings" style="visibility: hidden; opacity: 0;">
+    <details class="cfg">
+      <summary>Cursor settings</summary>
+      <label>Active <input type="checkbox" data-k="active"><output></output></label>
+      <label>Cursors<input type="range" data-k="cursors" min="1" max="20" step="1"><output></output></label>
+      <label>Typing speed<input type="range" data-k="typing" min=".25" max="3" step=".05"><output></output></label>
+      <label>Move speed<input type="range" data-k="moving" min=".25" max="3" step=".05"><output></output></label>
+      <label>Drag speed<input type="range" data-k="dragging" min=".25" max="3" step=".05"><output></output></label>
+    </details>
   </div>
 
-  <!-- ABOUT SECTION -->
-  <div id="about-section">
-    <span class="subheader-text" data-a="type">My Background / About Me</span>
-    <div class="about-section-content">
-      <div class="body-text" data-a="type">Hello, I'm Eric Harrison, and aspiering mechanical engineering student at Ontario Tech University</div>
-      <div class="body-text" data-a="type">Vitae justo eget magna fermentum. Imperdiet nulla malesuada pellentesque elit eget gravida. Aliquet nec ullamcorper sit amet. Aliquet sagittis id consectetur purus. Ac tortor dignissim convallis aenean. Enim neque volutpat ac tincidunt vitae. Lobortis feugiat vivamus at augue. Platea dictumst vestibulum rhoncus est pellentesque elit ullamcorper. Viverra orci sagittis eu volutpat. Massa tincidunt nunc pulvinar sapien et ligula. Donec enim diam vulputate ut.</div>
-    </div>
-  </div>
+  <!-- MAIN PAGE CONTENT -->
+  <div id="main-content">
 
-  <div id="education-and-awards-seciton">
-    <div id="education-section">
-      <span class="subheader-text" data-a="type">My Education</span>
-      <div class="education-and-awards-seciton-content">
-        <div class="education-card" data-a="place">
-          <div class="education-card-text-container">
-            <div class="education-title-bar">
-              <div class="subheader-text"><img class="education-logo" src="assets/images/OntarioTech.png" alt=""> Ontario Tech</div>
-              <div class="education-date-text">2025-Current</div>
+    <!-- PORTFOLIO HEADER -->
+    <div id="portfolio-header">
+      <div id="portfolio-header-text-container">
+        <div class="header-text">
+          <span class="main-title" data-a="type">Hey, I’m Eric Harrison.</span>
+          <div class="body-text" data-a="type">I’m a Mechanical Engineering Student and hobby coder who aims to help
+            other creatives build out their portfolios, skillset, and businesses.</div>
+        </div>
+        <div class="portfolio-header-actions">
+          <a class="button" id="my-project-link" href="#my-work-section" data-a="place"><span class="button-text">Check
+              out my projects</span><img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
+          <a class="button" id="my-hobbies-link" href="#my-hobbies-section" data-a="place"><span
+              class="button-text">Check out my Cool Hobbies</span><img src="./assets/icons/arrow-right.svg"
+              class="right-arrow-icon" alt="" /></a>
+        </div>
+      </div>
+      <div id="portfolio-header-image-container" data-a="place">
+        <img src="./assets/images/bitmoji.png" class="portfolio-header-image" alt="" />
+      </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <div id="about-section">
+      <span class="subheader-text" data-a="type">My Background / About Me</span>
+      <div class="about-section-content">
+        <div class="body-text" data-a="type">Hello, I'm Eric Harrison, and aspiering mechanical engineering student at
+          Ontario Tech University</div>
+        <div class="body-text" data-a="type">Vitae justo eget magna fermentum. Imperdiet nulla malesuada pellentesque
+          elit eget gravida. Aliquet nec ullamcorper sit amet. Aliquet sagittis id consectetur purus. Ac tortor
+          dignissim convallis aenean. Enim neque volutpat ac tincidunt vitae. Lobortis feugiat vivamus at augue. Platea
+          dictumst vestibulum rhoncus est pellentesque elit ullamcorper. Viverra orci sagittis eu volutpat. Massa
+          tincidunt nunc pulvinar sapien et ligula. Donec enim diam vulputate ut.</div>
+      </div>
+    </div>
+
+    <div id="education-and-awards-seciton">
+      <div id="education-section">
+        <span class="subheader-text" data-a="type">My Education</span>
+        <div class="education-and-awards-seciton-content">
+          <div class="education-card" data-a="place">
+            <div class="education-card-text-container">
+              <div class="education-title-bar">
+                <div class="subheader-text"><img class="education-logo" src="assets/images/OntarioTech.png" alt="">
+                  Ontario Tech</div>
+                <div class="education-date-text">2025-Current</div>
+              </div>
+              <div class="body-text">Bachelors in Mechanical Engineering (Co-op) (Honers)</div>
             </div>
-            <div class="body-text">Bachelors in Mechanical Engineering (Co-op) (Honers)</div>
           </div>
         </div>
       </div>
     </div>
-  </div>
 
-  <!-- PROJECTS / MY WORK SECTION -->
-  <div id="my-work-section">
-    <span class="subheader-text" data-a="type">My Work / My Projects</span>
-    <div class="projects-container">
-      <div class="project-card" data-a="place">
-        <img src="./assets/images/landingGear.png" class="project-image" alt="">
-        <div class="project-card-text-container">
-          <div class="subheader-text project-title" data-a="type">Landing Gear</div>
-          <div class="body-text project-card-text" data-a="type">Elit pellentesque habitant morbi tristique senectus et netus et. Elementum tempus egestas sed sed risus pretium quam. Nibh ipsum consequat nisl vel pretium</div>
+    <!-- PROJECTS / MY WORK SECTION -->
+    <div id="my-work-section">
+      <span class="subheader-text" data-a="type">My Work / My Projects</span>
+      <div class="projects-container">
+        <div class="project-card" data-a="place">
+          <img src="./assets/images/landingGear.png" class="project-image" alt="">
+          <div class="project-card-text-container">
+            <div class="subheader-text project-title" data-a="type">Landing Gear</div>
+            <div class="body-text project-card-text" data-a="type">Elit pellentesque habitant morbi tristique senectus
+              et netus et. Elementum tempus egestas sed sed risus pretium quam. Nibh ipsum consequat nisl vel pretium
+            </div>
+          </div>
+          <a class="button" href="/assets/pages/projects/landingGear/"><span class="button-text">Read More</span><img
+              src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
         </div>
-        <a class="button" href="/assets/pages/projects/landingGear/"><span class="button-text">Read More</span><img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
+        <div class="project-card" data-a="place">
+          <img src="/assets/images/rickshaw.jpg" class="project-image" alt="">
+          <div class="project-card-text-container">
+            <div class="subheader-text project-title" data-a="type">Automated Rickshaw</div>
+            <div class="body-text project-card-text" data-a="type">Elit pellentesque habitant morbi tristique senectus
+              et netus et. Elementum tempus egestas sed sed risus pretium quam. Nibh ipsum consequat nisl vel pretium
+            </div>
+          </div>
+          <a class="button" href="/assets/pages/projects/rickshaw/"><span class="button-text">Read More</span><img
+              src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
+        </div>
+        <div class="project-card" data-a="place">
+          <img src="/assets/images/scissorLift.png" class="project-image" alt="">
+          <div class="project-card-text-container">
+            <div class="subheader-text project-title" data-a="type">Scissor Lift</div>
+            <div class="body-text project-card-text" data-a="type">Elit pellentesque habitant morbi tristique senectus
+              et netus et. Elementum tempus egestas sed sed risus pretium quam. Nibh ipsum consequat nisl vel pretium
+            </div>
+          </div>
+          <a class="button" href="/assets/pages/projects/scissorLift/"><span class="button-text">Read More</span><img
+              src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
+        </div>
       </div>
-      <div class="project-card" data-a="place">
-        <img src="/assets/images/rickshaw.jpg" class="project-image" alt="">
-        <div class="project-card-text-container">
-          <div class="subheader-text project-title" data-a="type">Automated Rickshaw</div>
-          <div class="body-text project-card-text" data-a="type">Elit pellentesque habitant morbi tristique senectus et netus et. Elementum tempus egestas sed sed risus pretium quam. Nibh ipsum consequat nisl vel pretium</div>
+    </div>
+
+    <!-- HOBBIES SECTION -->
+    <div id="my-hobbies-section">
+      <span class="subheader-text" data-a="type">My Hobbies / My Projects</span>
+      <div class="projects-container">
+        <div class="project-card" data-a="place">
+          <img src="./assets/images/desktop.jpeg" class="project-image" alt="">
+          <div class="project-card-text-container">
+            <div class="subheader-text project-title" data-a="type">Project Name</div>
+            <div class="body-text project-card-text" data-a="type">Elit pellentesque habitant morbi tristique senectus
+              et netus et. Elementum tempus egestas sed sed risus pretium quam. Nibh ipsum consequat nisl vel pretium
+            </div>
+          </div>
+          <a class="button" href="./project-pages/project-template.html"><span class="button-text">Read More</span><img
+              src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
         </div>
-        <a class="button" href="/assets/pages/projects/rickshaw/"><span class="button-text">Read More</span><img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
-      </div>
-      <div class="project-card" data-a="place">
-        <img src="/assets/images/scissorLift.png" class="project-image" alt="">
-        <div class="project-card-text-container">
-          <div class="subheader-text project-title" data-a="type">Scissor Lift</div>
-          <div class="body-text project-card-text" data-a="type">Elit pellentesque habitant morbi tristique senectus et netus et. Elementum tempus egestas sed sed risus pretium quam. Nibh ipsum consequat nisl vel pretium</div>
+        <div class="project-card" data-a="place">
+          <img src="./assets/images/code.jpeg" class="project-image" alt="">
+          <div class="project-card-text-container">
+            <div class="subheader-text project-title" data-a="type">Coding</div>
+            <div class="body-text project-card-text" data-a="type">Elit pellentesque habitant morbi tristique senectus
+              et netus et. Elementum tempus egestas sed sed risus pretium quam. Nibh ipsum consequat nisl vel pretium
+            </div>
+          </div>
+          <a class="button" href="./project-pages/project-template.html"><span class="button-text">Read More</span><img
+              src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
         </div>
-        <a class="button" href="/assets/pages/projects/scissorLift/"><span class="button-text">Read More</span><img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
+        <div class="project-card" data-a="place">
+          <img src="./assets/images/Gundam.webp" class="project-image" alt="">
+          <div class="project-card-text-container">
+            <div class="subheader-text project-title" data-a="type">Gundam</div>
+            <div class="body-text project-card-text" data-a="type">Elit pellentesque habitant morbi tristique senectus
+              et netus et. Elementum tempus egestas sed sed risus pretium quam. Nibh ipsum consequat nisl vel pretium
+            </div>
+          </div>
+          <a class="button" href="./project-pages/project-template.html"><span class="button-text">Read More</span><img
+              src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- HOBBIES SECTION -->
-  <div id="my-hobbies-section">
-    <span class="subheader-text" data-a="type">My Hobbies / My Projects</span>
-    <div class="projects-container">
-      <div class="project-card" data-a="place">
-        <img src="./assets/images/desktop.jpeg" class="project-image" alt="">
-        <div class="project-card-text-container">
-          <div class="subheader-text project-title" data-a="type">Project Name</div>
-          <div class="body-text project-card-text" data-a="type">Elit pellentesque habitant morbi tristique senectus et netus et. Elementum tempus egestas sed sed risus pretium quam. Nibh ipsum consequat nisl vel pretium</div>
-        </div>
-        <a class="button" href="./project-pages/project-template.html"><span class="button-text">Read More</span><img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
-      </div>
-      <div class="project-card" data-a="place">
-        <img src="./assets/images/code.jpeg" class="project-image" alt="">
-        <div class="project-card-text-container">
-          <div class="subheader-text project-title" data-a="type">Coding</div>
-          <div class="body-text project-card-text" data-a="type">Elit pellentesque habitant morbi tristique senectus et netus et. Elementum tempus egestas sed sed risus pretium quam. Nibh ipsum consequat nisl vel pretium</div>
-        </div>
-        <a class="button" href="./project-pages/project-template.html"><span class="button-text">Read More</span><img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
-      </div>
-      <div class="project-card" data-a="place">
-        <img src="./assets/images/Gundam.webp" class="project-image" alt="">
-        <div class="project-card-text-container">
-          <div class="subheader-text project-title" data-a="type">Gundam</div>
-          <div class="body-text project-card-text" data-a="type">Elit pellentesque habitant morbi tristique senectus et netus et. Elementum tempus egestas sed sed risus pretium quam. Nibh ipsum consequat nisl vel pretium</div>
-        </div>
-        <a class="button" href="./project-pages/project-template.html"><span class="button-text">Read More</span><img src="./assets/icons/arrow-right.svg" class="right-arrow-icon" alt="" /></a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- FOOTER + scroll-to-top (global/footer.html) -->
-<div data-include="/global/footer.html"></div>
+  <!-- FOOTER + scroll-to-top (global/footer.html) -->
+  <div data-include="/global/footer.html"></div>
 
 </body>
+
 </html>

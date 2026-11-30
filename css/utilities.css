@@ -150,3 +150,72 @@ button:focus-visible {
         scroll-behavior: auto
     }
 }
+
+/* cursor settings panel */
+.cfg {
+    position: fixed;
+    right: max(.8rem, env(safe-area-inset-right, 0px));
+    bottom: calc(.8rem + env(safe-area-inset-bottom, 0px));
+    z-index: 70;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-size: .75rem;
+    font-weight: 500;
+    color: var(--ink)
+}
+
+.cfg[open] {
+    width: min(19rem, calc(100vw - 1.6rem))
+}
+
+.cfg summary {
+    cursor: pointer;
+    padding: .5rem .8rem;
+    list-style: none
+}
+
+.cfg summary::-webkit-details-marker {
+    display: none
+}
+
+.cfg summary:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 2px
+}
+
+.cfg[open] summary {
+    border-bottom: 1px solid var(--line)
+}
+
+.cfg label {
+    display: grid;
+    grid-template-columns: 6.5rem 1fr 2.6rem;
+    align-items: center;
+    gap: .5rem;
+    padding: .4rem .8rem
+}
+
+.cfg input {
+    accent-color: var(--primary);
+    width: 100%;
+    min-width: 0
+}
+
+.cfg output {
+    text-align: right;
+    color: var(--mut)
+}
+
+@media (prefers-reduced-motion:reduce) {
+
+    .cur,
+    .sel,
+    .cfg {
+        display: none
+    }
+
+    html {
+        scroll-behavior: auto
+    }
+}
