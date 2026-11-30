@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!--
+  Keep this file unchanged to use as a template for all future project pages.
+  For every new project, copy it into the project-pages folder with a name related to the project.
+  Add data-a="type" to plain text and data-a="place" to images, cards and blocks to animate them.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="/assets/images/bitmoji.png" />
+  <title>Project Title</title>
+  <meta name="description" content="Project description - Eric Harrison's Portfolio.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;800&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/css/layout.css">
+  <link rel="stylesheet" href="/css/typography.css">
+  <link rel="stylesheet" href="/css/utilities.css">
+  <script defer src="/js/script.js"></script>
+</head>
+<body>
+  <!-- NAVBAR + contact popup (global/navbar.html) -->
+  <div data-include="/global/navbar.html"></div>
+
+  <div id="main-content">
+
+    <!-- PROJECT HEADER -->
+    <div id="project-header">
+      <span class="main-title" data-a="type">Project Title</span>
+      <div class="project-section">
+        <a class="button" href="#" target="_blank" rel="noopener" data-a="place">
+          <span class="button-text">View on GitHub</span>
+        </a>
+      </div>
+      <img class="project-header-image" data-a="place" src="/assets/images/desktop.jpeg" alt="Describe the main project image">
+    </div>
+
+    <!-- PROJECT DETAILS -->
+    <div id="project-details">
+      <div class="project-details-content">
+
+        <div class="project-section">
+          <span class="subheader-text" data-a="type">Overview</span>
+          <div class="body-text" data-a="type">Describe the project: the problem, the goal and the result.</div>
+        </div>
+
+        <div class="project-section">
+          <span class="subheader-text" data-a="type">My Role</span>
+          <div class="body-text" data-a="type">Describe what you personally worked on.</div>
+        </div>
+
+        <div class="project-section">
+          <span class="subheader-text" data-a="type">Highlights</span>
+          <ul class="project-list body-text">
+            <li data-a="type">Something important about the project</li>
+            <li data-a="type">Another key detail or result</li>
+            <li data-a="type">Something unique or hard you solved</li>
+          </ul>
+        </div>
+
+        <div class="project-section">
+          <span class="subheader-text" data-a="type">Gallery</span>
+          <div class="project-gallery-content">
+            <div class="gallery-image-container half-width" data-a="place">
+              <span class="body-text">Image caption</span>
+              <img class="gallery-image" src="/assets/images/code.jpeg" alt="Describe this image">
+            </div>
+            <div class="gallery-image-container half-width" data-a="place">
+              <span class="body-text">Image caption</span>
+              <img class="gallery-image" src="/assets/images/sketchbook.jpeg" alt="Describe this image">
+            </div>
+          </div>
+        </div>
+
+        <div class="project-section">
+          <span class="subheader-text" data-a="type">Software &amp; Tools</span>
+          <div class="body-text" data-a="type">List the tools and technologies you used.</div>
+        </div>
+
+        <div class="project-section">
+          <span class="subheader-text" data-a="type">Team</span>
+          <div class="body-text" data-a="type">Who worked on this with you.</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER + scroll-to-top (global/footer.html) -->
+  <div data-include="/global/footer.html"></div>
+</body>
+</html>

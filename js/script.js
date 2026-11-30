@@ -25,7 +25,7 @@
 
   // ---- Cursor settings (edit these to change speeds and cursor count) ----
   var CONFIG = {
-    cursors: 8,   // how many cursors build the page at once (1-8)
+    cursors: 10,   // how many cursors build the page at once (1-8)
     typing: 1.5,    // typing speed multiplier
     moving: 1.5,    // cursor travel speed multiplier
     dragging: 1.5   // drag-select speed multiplier
@@ -178,7 +178,11 @@
     await sleep(380);
   }
   async function run(sec) {
-    var q = [].slice.call(sec.querySelectorAll('[data-a]'));
+    var q = [].slice.call(sec.querySelectorAll('[data-a]')).filter(function (el) {
+      if (el._claimed) return false;
+      el._claimed = true;
+      return true;
+    });
     async function w() {
       var c = await get();
       while (q.length) {
@@ -204,8 +208,10 @@
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); run(e.target); } });
     }, { threshold: .12 });
-    ['#portfolio-header', '#about-section', '#education-and-awards-seciton', '#my-work-section', '#my-hobbies-section', '#footer']
-      .forEach(function (s) { var el = document.querySelector(s); if (el) io.observe(el); });
+    // main page sections, then project-page header and sections
+    ['#portfolio-header', '#about-section', '#education-and-awards-seciton', '#my-work-section', '#my-hobbies-section',
+     '#footer', '#project-header', '.project-details-content > .project-section']
+      .forEach(function (s) { document.querySelectorAll(s).forEach(function (el) { io.observe(el); }); });
   }
   // Measure after web fonts load so reserved sizes are exact.
   Promise.race([document.fonts ? document.fonts.ready : Promise.resolve(), sleep(1500)]).then(init);
