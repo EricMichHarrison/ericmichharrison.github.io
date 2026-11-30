@@ -1,11 +1,26 @@
-:root {
+/* :root {
     --bg: #08080c;
     --ink: #f3f3f6;
     --mut: #a3a3b0;
     --card: #101018;
     --line: #262631;
-    --red: #ff4d55;
-    --redbg: rgba(255, 77, 85, .13);
+    --primary: #ff4d55;
+    --primarybg: rgba(255, 77, 85, .13);
+    --glow: rgba(255, 77, 85, .1);
+    --icon: brightness(0) invert(1);
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px)
+} */
+
+:root {
+    --bg: #f6f5ed;
+    --ink: #4b2525;
+    --mut: #a3a3b0;
+    --card: #101018;
+    --line: #262631;
+    --primary: #3a438c;
+    --primarybg: rgba(255, 77, 85, .13);
     --glow: rgba(255, 77, 85, .1);
     --icon: brightness(0) invert(1);
     box-sizing: border-box;

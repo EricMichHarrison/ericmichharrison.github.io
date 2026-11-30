@@ -24,7 +24,7 @@
 
 .nav-title-link::before {
     content: "EH";
-    background: var(--red);
+    background: var(--primary);
     color: #fff;
     font: 500 .72rem/1 "JetBrains Mono", ui-monospace, monospace;
     padding: .35rem .45rem;
@@ -45,7 +45,7 @@
 
 .nav-links .button:hover {
     color: var(--ink);
-    background: var(--redbg)
+    background: var(--primarybg)
 }
 
 @media (max-width:560px) {
@@ -264,8 +264,8 @@
 }
 
 .contact-methods a:hover {
-    border-color: var(--red);
-    background: var(--redbg)
+    border-color: var(--primary);
+    background: var(--primarybg)
 }
 
 .scroll-to-top {
@@ -315,7 +315,7 @@
 }
 
 .icon-link:hover {
-    border-color: var(--red)
+    border-color: var(--primary)
 }
 
 .footer-icon {
@@ -382,7 +382,7 @@
 }
 
 .project-list li::marker {
-    color: var(--red)
+    color: var(--primary)
 }
 
 .concept-list {
@@ -466,7 +466,7 @@
 }
 
 .bom-toggle summary:focus-visible {
-    outline: 3px solid var(--red);
+    outline: 3px solid var(--primary);
     outline-offset: 2px
 }
 

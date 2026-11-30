@@ -9,8 +9,8 @@
         --mut: #5d5d6b;
         --card: #fff;
         --line: #dcdce5;
-        --red: #d71f2b;
-        --redbg: rgba(215, 31, 43, .09);
+        --primary: #d71f2b;
+        --primarybg: rgba(215, 31, 43, .09);
         --glow: rgba(215, 31, 43, .06);
         --icon: brightness(0)
     }
@@ -22,8 +22,8 @@
     --mut: #5d5d6b;
     --card: #fff;
     --line: #dcdce5;
-    --red: #d71f2b;
-    --redbg: rgba(215, 31, 43, .09);
+    --primary: #d71f2b;
+    --primarybg: rgba(215, 31, 43, .09);
     --glow: rgba(215, 31, 43, .06);
     --icon: brightness(0)
 }
@@ -59,7 +59,7 @@ img {
 
 a:focus-visible,
 button:focus-visible {
-    outline: 3px solid var(--red);
+    outline: 3px solid var(--primary);
     outline-offset: 3px
 }
 
@@ -69,7 +69,7 @@ button:focus-visible {
     gap: .5rem;
     padding: .7rem 1.2rem;
     border-radius: 6px;
-    background: var(--red);
+    background: var(--primary);
     color: #fff;
     text-decoration: none;
     cursor: pointer
